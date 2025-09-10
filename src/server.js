@@ -19,6 +19,10 @@ const healthRoutes = require('./routes/health');
 const apiRoutes = require('./routes/api');
 const uploadRoutes = require('./routes/upload');
 
+// Swagger
+const swaggerUi = require('swagger-ui-express');
+const swaggerSpecs = require('./config/swagger');
+
 class UltraBeastServer {
   constructor() {
     this.app = express();
@@ -100,6 +104,9 @@ class UltraBeastServer {
   setupRoutes() {
     logger.info('Setting up routes...');
     
+    // API Documentation
+    this.app.use('/docs', swaggerUi.serve, swaggerUi.setup(swaggerSpecs));
+    
     // API routes
     this.app.use('/health', healthRoutes);
     this.app.use('/api/v1', apiRoutes);
@@ -129,7 +136,7 @@ class UltraBeastServer {
           health: '/health',
           api: '/api/v1',
           upload: '/api/v1/upload',
-          docs: '/docs (coming soon)'
+          docs: '/docs'
         }
       });
     });
