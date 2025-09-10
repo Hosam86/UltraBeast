@@ -1,0 +1,59 @@
+{
+  "name": "ultra-free-beast-server",
+  "version": "1.0.0",
+  "description": "Lightweight, fast, and powerful Node.js server with Express, Redis, BullMQ, Socket.io, and modular architecture",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest",
+    "lint": "eslint src/",
+    "docker:build": "docker build -t ultra-beast-server .",
+    "docker:run": "docker run -p 5000:5000 ultra-beast-server"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "redis",
+    "bullmq",
+    "socket.io",
+    "api",
+    "server",
+    "microservice"
+  ],
+  "author": "Ultra Beast Server",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "bullmq": "^4.18.3",
+    "compression": "^1.8.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.1",
+    "express-slow-down": "^2.1.0",
+    "helmet": "^7.2.0",
+    "ioredis": "^5.7.0",
+    "joi": "^17.13.3",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "node-cron": "^3.0.3",
+    "pino": "^8.21.0",
+    "pino-pretty": "^10.3.1",
+    "redis": "^4.7.1",
+    "socket.io": "^4.8.1",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "eslint": "^8.55.0",
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.10",
+    "supertest": "^6.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  }
+}
