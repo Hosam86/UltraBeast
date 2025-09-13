@@ -1,0 +1,40 @@
+{"level":50,"time":1757466841438,"pid":1231,"hostname":"22fa27e80cf6","msg":"Redis connection error:"}
+{"level":40,"time":1757466841439,"pid":1231,"hostname":"22fa27e80cf6","msg":"Redis: Connection closed"}
+{"level":50,"time":1757466841439,"pid":1231,"hostname":"22fa27e80cf6","msg":"Failed to connect to Redis:"}
+{"level":50,"time":1757466841439,"pid":1231,"hostname":"22fa27e80cf6","msg":"Failed to initialize server:"}
+{"level":50,"time":1757466841440,"pid":1231,"hostname":"22fa27e80cf6","msg":"Failed to start server:"}
+{"level":50,"time":1757466851140,"pid":1260,"hostname":"22fa27e80cf6","msg":"Redis connection error:"}
+{"level":40,"time":1757466851141,"pid":1260,"hostname":"22fa27e80cf6","msg":"Redis: Connection closed"}
+{"level":50,"time":1757466851141,"pid":1260,"hostname":"22fa27e80cf6","msg":"Failed to connect to Redis:"}
+{"level":50,"time":1757466851141,"pid":1260,"hostname":"22fa27e80cf6","msg":"Failed to initialize server:"}
+{"level":50,"time":1757466851141,"pid":1260,"hostname":"22fa27e80cf6","msg":"Failed to start server:"}
+{"level":50,"time":1757517048632,"pid":182,"hostname":"af9fcaf06d76","msg":"Redis connection error:"}
+{"level":40,"time":1757517048634,"pid":182,"hostname":"af9fcaf06d76","msg":"Redis: Connection closed"}
+{"level":50,"time":1757517048634,"pid":182,"hostname":"af9fcaf06d76","msg":"Failed to connect to Redis:"}
+{"level":50,"time":1757517048634,"pid":182,"hostname":"af9fcaf06d76","msg":"Failed to initialize server:"}
+{"level":50,"time":1757517048634,"pid":182,"hostname":"af9fcaf06d76","msg":"Failed to start server:"}
+{"level":50,"time":1757582657367,"pid":169,"hostname":"61a35ea01f4a","msg":"Redis connection error:"}
+{"level":40,"time":1757582657368,"pid":169,"hostname":"61a35ea01f4a","msg":"Redis: Connection closed"}
+{"level":50,"time":1757582657368,"pid":169,"hostname":"61a35ea01f4a","msg":"Failed to connect to Redis:"}
+{"level":50,"time":1757582657368,"pid":169,"hostname":"61a35ea01f4a","msg":"Failed to initialize server:"}
+{"level":50,"time":1757582657368,"pid":169,"hostname":"61a35ea01f4a","msg":"Failed to start server:"}
+{"level":50,"time":1757727678355,"pid":184,"hostname":"c4ad1eb2b592","msg":"Redis connection error:"}
+{"level":40,"time":1757727678355,"pid":184,"hostname":"c4ad1eb2b592","msg":"Redis: Connection closed"}
+{"level":50,"time":1757727678355,"pid":184,"hostname":"c4ad1eb2b592","msg":"Failed to connect to Redis:"}
+{"level":50,"time":1757727678355,"pid":184,"hostname":"c4ad1eb2b592","msg":"Failed to initialize server:"}
+{"level":50,"time":1757727678355,"pid":184,"hostname":"c4ad1eb2b592","msg":"Failed to start server:"}
+{"level":50,"time":1757728235586,"pid":347,"hostname":"c4ad1eb2b592","msg":"Redis connection error:"}
+{"level":40,"time":1757728235587,"pid":347,"hostname":"c4ad1eb2b592","msg":"Redis: Connection closed"}
+{"level":50,"time":1757728235587,"pid":347,"hostname":"c4ad1eb2b592","msg":"Failed to connect to Redis:"}
+{"level":50,"time":1757728235587,"pid":347,"hostname":"c4ad1eb2b592","msg":"Failed to initialize server:"}
+{"level":50,"time":1757728235587,"pid":347,"hostname":"c4ad1eb2b592","msg":"Failed to start server:"}
+{"level":50,"time":1757750311837,"pid":146,"hostname":"f76e4edba512","msg":"Redis connection error:"}
+{"level":40,"time":1757750311838,"pid":146,"hostname":"f76e4edba512","msg":"Redis: Connection closed"}
+{"level":50,"time":1757750311838,"pid":146,"hostname":"f76e4edba512","msg":"Failed to connect to Redis:"}
+{"level":50,"time":1757750311838,"pid":146,"hostname":"f76e4edba512","msg":"Failed to initialize server:"}
+{"level":50,"time":1757750311838,"pid":146,"hostname":"f76e4edba512","msg":"Failed to start server:"}
+{"level":50,"time":1757753527215,"pid":151,"hostname":"3b38da4afe06","msg":"Redis connection error:"}
+{"level":40,"time":1757753527215,"pid":151,"hostname":"3b38da4afe06","msg":"Redis: Connection closed"}
+{"level":50,"time":1757753527215,"pid":151,"hostname":"3b38da4afe06","msg":"Failed to connect to Redis:"}
+{"level":50,"time":1757753527215,"pid":151,"hostname":"3b38da4afe06","msg":"Failed to initialize server:"}
+{"level":50,"time":1757753527215,"pid":151,"hostname":"3b38da4afe06","msg":"Failed to start server:"}
